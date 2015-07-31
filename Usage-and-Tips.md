@@ -1,5 +1,4 @@
 ##Usage  
-Bullets describing situations **Slider** is good at addressing. 
 
 + Sliders are great for recording a numerical value in a question; however they are also useful for gauging opinion and judgement.   
 
